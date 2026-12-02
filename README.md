@@ -157,7 +157,7 @@ I build CLI encrypt/decrypt helpers, payload encode/decode utilities, license si
 
 For testing requests, include scope, authorization, and objective. I only test within authorized scope.
 
-[![GitHub](https://img.shields.io/badge/GitHub-mylofbit404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/mylofbit404) [![Email](https://img.shields.io/badge/Email-myvoid404.dev@protonmail.com-141321?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:myvoid404.dev@protonmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-mylofbit404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/mylofbit404) [![Email](https://img.shields.io/badge/Email-mylofi.downloader@proton.me-141321?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:mylofi.downloader@proton.me)
 
 </div>
 
